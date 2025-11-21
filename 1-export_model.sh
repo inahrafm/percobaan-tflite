@@ -1,0 +1,1 @@
+yolo export model=yolov8n.pt format=tflite imgsz=640
